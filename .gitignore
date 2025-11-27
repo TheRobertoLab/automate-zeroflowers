@@ -1,0 +1,10 @@
+# Exclude sensitive files
+config
+database.sqlite
+encryption-key
+
+# Exclude logs
+*.log
+
+# Keep workflows
+!workflows/
